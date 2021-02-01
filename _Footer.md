@@ -1,0 +1,5 @@
+FIWARE is a framework of open source platform components to access and manage heterogeneous context information through open APIs. It enables reactive Smart Solutions in different domains such as Smart Cities and Smart Industry.
+
+During the runtime of BOOST4.0 project, the FIWARE EIDS CIM REST Connector has been developed in cooperation with the community members UPM, Universidad Politécnica de Madrid, and Martel Innovate. It can be implemented with the FIWARE Context Broker providing the NGSI interface in its proven version 2 or the latest ETSI GS CIM standard NGSI-LD embracing the concepts of linked data and the semantic web. 
+
+Both NGSI versions allow users to provide, consume, and subscribe to context information in multiple scenarios and involving multiple stakeholders. They enable close to real-time access to and exchange of information coming from many kinds of data sources. Combined with FIWARE Smart Data Models, this approach offers easy and seamless interoperability within the EIDS, while reusing existing and well-adapted FIWARE standards and technology. Beyond that, also other existing REST(ful) APIs can be connected to the IDS.
