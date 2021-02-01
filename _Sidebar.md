@@ -2,6 +2,6 @@
 
 [FIWARE Homepage](https://www.fiware.org/)
 
-![Boost4.0 Logo](https://boost40.eu/wp-content/uploads/2018/01/boost-n-6.png)
+![Boost4.0 Logo](https://github.com/boostfiware/fiware-eids-cim-rest-connector/blob/main/doc/img/BoostLogo.png)
 
 [Boost4.0 Homepage](Boost4.0 Homepage)
