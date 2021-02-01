@@ -1,4 +1,4 @@
-[[Home|Home]]
+[[Home of Wiki|Home]]
 
 [[https://github.com/boostfiware/fiware-eids-cim-rest-connector/blob/main/doc/img/PoweredByFiwareLogo.png|alt=FIWARE Logo]]
 [FIWARE Homepage](https://www.fiware.org/)
