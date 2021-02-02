@@ -1,4 +1,4 @@
-[[Home of Wiki|Home]]
+[[Wiki Home|Home]]
 
 [[https://github.com/boostfiware/fiware-eids-cim-rest-connector/blob/main/docs/img/PoweredByFiwareLogo.png|alt=FIWARE Logo]]
 [FIWARE - Industry community](https://www.fiware.org/community/smart-industry/)
